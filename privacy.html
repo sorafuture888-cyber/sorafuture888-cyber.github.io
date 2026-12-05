@@ -4,25 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>隱私權政策 Privacy Policy</title>
+<title>隱私權政策 Privacy Policy｜頻道管理工具</title>
 <style>
-body{max-width:720px;margin:40px auto;padding:0 20px;font-family:system-ui,"Noto Sans TC",sans-serif;line-height:1.8;color:#222}
-h1{font-size:1.5em}h2{font-size:1.15em;margin-top:2em}
+body{max-width:760px;margin:40px auto;padding:0 20px;font-family:system-ui,"Noto Sans TC",sans-serif;line-height:1.75;color:#222}
+h1{font-size:1.5em}h2{font-size:1.15em;margin-top:1.8em}
+.yt{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.yt i{display:inline-block;width:28px;height:20px;background:#f00;border-radius:5px;position:relative}
+.yt i:after{content:"";position:absolute;left:11px;top:5px;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+nav a{margin-right:14px}
 </style>
 </head>
 <body>
-<h1>隱私權政策</h1>
-<p>本工具（guanhai-upload）僅供頻道擁有者本人管理自己的 YouTube 頻道使用，例如上傳影片、設定標題說明、排定公開時間、上傳字幕與讀取頻道數據。</p>
+<nav><a href="tool.html">工具首頁 Home</a><a href="privacy.html">隱私權政策 Privacy</a><a href="terms.html">服務條款 Terms</a></nav>
+<h1>隱私權政策 Privacy Policy</h1>
+<p class="yt"><i></i>本工具使用 YouTube API 服務 / This tool uses YouTube API Services</p>
+
+<h2>1. 本工具是什麼 What this tool is</h2>
+<p>「頻道管理工具」（Google Cloud 專案 guanhai-upload）是頻道擁有者本人在自己電腦上執行的程式，只用來管理擁有者自己的 YouTube 頻道：上傳影片、設定標題／說明／縮圖、排定公開時間、加入播放清單、上傳字幕、發布置頂留言、讀取自己頻道的數據。不對外提供服務，沒有其他使用者。</p>
+<p>This tool (Google Cloud project "guanhai-upload") is a private desktop script run only by the channel owner to manage the owner's own YouTube channels: uploading videos, setting titles/descriptions/thumbnails, scheduling, playlists, captions, pinned comments and reading the owner's own channel analytics. It is not offered to the public and has no other users.</p>
+
+<h2>2. YouTube API 服務 YouTube API Services</h2>
+<p>本工具使用 YouTube API 服務。使用本工具即表示您同意受 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 約束，並適用 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+<p>This tool uses YouTube API Services. By using it you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
+
+<h2>3. 存取哪些資料 What data is accessed</h2>
 <ul>
-<li>只有在頻道擁有者本人登入並同意授權後，才會存取該帳號的 YouTube 頻道資料。</li>
-<li>授權資料只存放在擁有者自己的電腦上，不會上傳到其他伺服器。</li>
-<li>不收集、不出售、不分享任何使用者或觀眾的個人資料給第三方。</li>
-<li>本工具使用 YouTube API 服務，並遵守 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
-<li>可隨時到 <a href="https://myaccount.google.com/permissions">Google 帳戶權限頁面</a> 撤銷授權。</li>
+<li>只有頻道擁有者登入並在 Google 同意畫面按「允許」後，才會存取該帳號的 YouTube 頻道資訊、影片、播放清單、字幕、留言與數據。</li>
+<li>Only after the channel owner signs in and grants consent on Google's OAuth screen, the tool accesses that account's channel info, videos, playlists, captions, comments and analytics.</li>
 </ul>
 
-<h2>Privacy Policy</h2>
-<p>This tool (guanhai-upload) is used only by the channel owner to manage their own YouTube channels (uploading videos, editing titles and descriptions, scheduling, captions and channel analytics). Access is granted only after the owner signs in and consents. Credentials are stored only on the owner's own computer. No personal data is collected, sold or shared with third parties. This tool uses YouTube API Services and follows the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
+<h2>4. 如何使用與儲存 How data is used and stored</h2>
+<ul>
+<li>資料只用來完成擁有者自己下的指令（例如上傳某支影片），不做其他用途。</li>
+<li>授權憑證（OAuth token）只存在擁有者自己的電腦上，不上傳到任何伺服器，不與任何第三方分享、出售或轉讓。</li>
+<li>本工具不使用 Cookie，不在裝置上存放其他使用者的資訊。</li>
+<li>Data is used only to carry out the owner's own commands. OAuth tokens are stored only on the owner's computer; nothing is uploaded to other servers, shared, sold or transferred to third parties. No cookies are used.</li>
+</ul>
+
+<h2>5. 刪除與撤銷 Deletion and revocation</h2>
+<ul>
+<li>擁有者可隨時到 <a href="https://security.google.com/settings/security/permissions">Google 安全性設定頁面</a> 撤銷本工具的存取權。</li>
+<li>撤銷授權或要求刪除後，本機的授權檔與快取資料會在 7 天內刪除。透過 API 取得的資料不會保存超過 30 天。</li>
+<li>Access can be revoked at any time via the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. After revocation or a deletion request, local token files and cached data are deleted within 7 days. API data is never stored longer than 30 days.</li>
+</ul>
+
+
+
 <p>最後更新 Last updated：2026-12-05</p>
 </body>
 </html>
